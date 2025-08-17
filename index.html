@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gourmet Chocolate Cake Recipe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="recipe-card">
+      <div class="recipe-header">
+        <h1 class="recipe-title">Decadent Chocolate Cake</h1>
+        <div class="recipe-meta">
+          <div class="meta-item">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            ></svg>
+            <span>30 mins</span>
+          </div>
+          <div class="meta-item">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>8 servings</span>
+          </div>
+          <div class="meta-item">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              ></path>
+            </svg>
+            <span>Easy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="recipe-image-container">
+        <!-- Detailed alt text for image generation -->
+        <img
+          src="https://placehold.co/800x350.png?text=Decadent+Chocolate+Cake"
+          alt="Delicious chocolate cake with rich ganache frosting, topped with fresh raspberries and chocolate shavings"
+          class="recipe-image"
+        />
+      </div>
+
+      <div class="recipe-content">
+        <div class="ingredients-section">
+          <h2 class="section-title">
+            Ingredients
+            <button
+              id="toggle-ingredients"
+              class="btn btn-secondary"
+              style="padding: 5px 10px; font-size: 0.9rem"
+            >
+              Show/Hide
+            </button>
+          </h2>
+          <ul class="ingredients-list" id="ingredients">
+            <li class="ingredient">
+              <input type="checkbox" id="ing1" />
+              <label for="ing1">1 ¾ cups all-purpose flour</label>
+            </li>
+            <li class="ingredient">
+              <input type="checkbox" id="ing2" />
+              <label for="ing2">2 cups granulated sugar</label>
+            </li>
+            <li class="ingredient">
+              <input type="checkbox" id="ing3" />
+              <label for="ing3">¾ cup cocoa powder</label>
+            </li>
+            <li class="ingredient">
+              <input type="checkbox" id="ing4" />
+              <label for="ing4">1 ½ tsp baking powder</label>
+            </li>
+            <li class="ingredient">
+              <input type="checkbox" id="ing5" />
+              <label for="ing5">1 ½ tsp baking soda</label>
+            </li>
+            <li class="ingredient">
+              <input type="checkbox" id="ing6" />
+              <label for="ing6">1 tsp salt</label>
+            </li>
+            <li class="ingredient">
+              <input type="checkbox" id="ing7" />
+              <label for="ing7">2 eggs</label>
+            </li>
+            <li class="ingredient">
+              <input type="checkbox" id="ing8" />
+              <label for="ing8">1 cup milk</label>
+            </li>
+            <li class="ingredient">
+              <input type="checkbox" id="ing9" />
+              <label for="ing9">½ cup vegetable oil</label>
+            </li>
+            <li class="ingredient">
+              <input type="checkbox" id="ing10" />
+              <label for="ing10">2 tsp vanilla extract</label>
+            </li>
+            <li class="ingredient">
+              <input type="checkbox" id="ing11" />
+              <label for="ing11">1 cup boiling water</label>
+            </li>
+          </ul>
+        </div>
+
+        <div class="instructions-section">
+          <h2 class="section-title">Instructions</h2>
+          <div class="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+          </div>
+          <div class="steps-container" id="steps">
+            <div class="step" data-step="1">
+              <div class="step-number">1</div>
+              <p>
+                Preheat oven to 350°F (175°C). Grease and flour two 9-inch round
+                baking pans.
+              </p>
+            </div>
+            <div class="step" data-step="2">
+              <div class="step-number">2</div>
+              <p>
+                In a large bowl, sift together the flour, sugar, cocoa, baking
+                powder, baking soda, and salt.
+              </p>
+            </div>
+            <div class="step" data-step="3">
+              <div class="step-number">3</div>
+              <p>
+                Add eggs, milk, oil, and vanilla. Beat on medium speed for 2
+                minutes.
+              </p>
+            </div>
+            <div class="step" data-step="4">
+              <div class="step-number">4</div>
+              <p>
+                Stir in boiling water (batter will be thin). Pour evenly into
+                the prepared pans.
+              </p>
+            </div>
+            <div class="step" data-step="5">
+              <div class="step-number">5</div>
+              <p>
+                Bake 30-35 minutes until a toothpick inserted in center comes
+                out clean.
+              </p>
+            </div>
+            <div class="step" data-step="6">
+              <div class="step-number">6</div>
+              <p>
+                Cool 10 minutes before removing from pans to wire racks to cool
+                completely.
+              </p>
+            </div>
+          </div>
+
+          <div class="timer-container" id="timer">
+            <div class="timer-display" id="timer-display">00:30:00</div>
+          </div>
+
+          <div class="btn-group">
+            <button id="start-cooking" class="btn btn-primary">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              Start Cooking
+            </button>
+            <button id="next-step" class="btn btn-secondary" disabled>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+              Next Step
+            </button>
+            <button id="print-btn" class="btn btn-secondary">
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                <path
+                  d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"
+                ></path>
+                <rect x="6" y="14" width="12" height="8"></rect>
+              </svg>
+              Print
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
